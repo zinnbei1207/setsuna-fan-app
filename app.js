@@ -28,6 +28,16 @@ appLinks.forEach((attrs) => {
 // 未解禁予定は先に unreleased で登録し、公式解禁後に詳細を追記して published へ変更する。
 // homeUntil は「ホームの次回ライブ候補から外す時刻」。特典会終了時刻を基本に設定。
 const liveEvents = [
+  { id: '2026-12-12-unreleased-1', status: 'unreleased', date: '2026-12-12', day: 'SAT', title: '未解禁', place: '', homeUntil: '2026-12-12T23:59:59+09:00' },
+  { id: '2026-12-13-unreleased-1', status: 'unreleased', date: '2026-12-13', day: 'SUN', title: '未解禁', place: '', homeUntil: '2026-12-13T23:59:59+09:00' },
+  { id: '2026-12-16-unreleased-1', status: 'unreleased', date: '2026-12-16', day: 'WED', title: '未解禁', place: '', homeUntil: '2026-12-16T23:59:59+09:00' },
+  { id: '2026-12-18-unreleased-1', status: 'unreleased', date: '2026-12-18', day: 'FRI', title: '未解禁', place: '', homeUntil: '2026-12-18T23:59:59+09:00' },
+  { id: '2026-12-19-unreleased-1', status: 'unreleased', date: '2026-12-19', day: 'SAT', title: '未解禁', place: '', homeUntil: '2026-12-19T23:59:59+09:00' },
+  { id: '2026-12-19-unreleased-2', status: 'unreleased', date: '2026-12-19', day: 'SAT', title: '未解禁', place: '', homeUntil: '2026-12-19T23:59:59+09:00' },
+  { id: '2026-12-20-unreleased-1', status: 'unreleased', date: '2026-12-20', day: 'SUN', title: '未解禁', place: '', homeUntil: '2026-12-20T23:59:59+09:00' },
+  { id: '2026-12-22-unreleased-1', status: 'unreleased', date: '2026-12-22', day: 'TUE', title: '未解禁', place: '', homeUntil: '2026-12-22T23:59:59+09:00' },
+  { id: '2026-12-25-unreleased-1', status: 'unreleased', date: '2026-12-25', day: 'FRI', title: '未解禁', place: '', homeUntil: '2026-12-25T23:59:59+09:00' },
+  { id: '2026-12-27-unreleased-1', status: 'unreleased', date: '2026-12-27', day: 'SUN', title: '未解禁', place: '', homeUntil: '2026-12-27T23:59:59+09:00' },
   { id: '2026-12-12-idolsuki-christmas', status: 'published', date: '2026-12-12', day: 'SAT', title: 'アイドル好きで何がわるい Christmas', place: 'アメリカ村DROP', homeUntil: '2026-12-12T17:25:00+09:00', openStart: 'OPEN 15:20 / START 15:40', performance: '🎤 16:10–16:25 / 📸 16:35–17:25（並行C）', note: '優先 ¥2,500 / 一般 ¥1,500（ドリンク代別） / 販売 12/6 20:00〜12/12 15:40 / 特典会 VOXJAPAN 第1スタジオ / 整理番号順・エリア分けあり / 撮影可否は出演者へ確認・三脚等禁止 / 電話番号認証必須', ticket: 'https://ticketdive.com/event/IdolSukiDeNaniGaWarui1212', badge: 'LIVE' },
   { id: '2026-12-12-zanki-half', status: 'published', date: '2026-12-12', day: 'SAT', title: '残機、半分。', place: 'TMD hall', homeUntil: '2026-12-12T23:59:59+09:00', openStart: 'OPEN 10:00 / START 10:20', performance: '', note: '優先 ¥2,000 / 一般 ¥1,500（+1D） / 販売 12/6 21:00〜12/12 10:20 / エリア分けあり・整理番号順入場 / 撮影可否は出演者へ確認・三脚等禁止 / 電話番号認証必須', ticket: 'https://ticketdive.com/event/ZankiHalf1212', badge: 'LIVE' },
   { id: '2026-12-13-zanki-half', status: 'published', date: '2026-12-13', day: 'SUN', title: '残機、半分。', place: '心斎橋VARON', homeUntil: '2026-12-13T11:50:00+09:00', openStart: 'OPEN 08:05 / START 08:20', performance: '🎤 10:25–10:40 / 📸 11:00–11:50', note: '優先 ¥2,500 / 一般 ¥2,000（+1D） / チケット販売開始 12/4 19:00', ticket: 'https://ticketdive.com/event/ZankiHalf1213', badge: 'LIVE' },
